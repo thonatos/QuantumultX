@@ -1367,8 +1367,6 @@ host-suffix, funcdn.com, geo_cn
 host-suffix, funnycore.com, geo_cn
 host-suffix, funshion.com, geo_cn
 host-suffix, funshion.net, geo_cn
-host-suffix, futu5.com, geo_cn
-host-suffix, futunn.com, geo_cn
 host-suffix, fuwai.com, geo_cn
 host-suffix, fuwj.com, geo_cn
 host-suffix, fxxz.com, geo_cn
@@ -5776,7 +5774,6 @@ ip-cidr, 103.144.158.0/23, geo_cn
 ip-cidr, 103.144.240.0/23, geo_cn
 ip-cidr, 103.145.38.0/23, geo_cn
 ip-cidr, 103.145.42.0/23, geo_cn
-ip-cidr, 103.145.60.0/23, geo_cn
 ip-cidr, 103.145.92.0/22, geo_cn
 ip-cidr, 103.145.98.0/23, geo_cn
 ip-cidr, 103.145.188.0/22, geo_cn
@@ -7406,6 +7403,7 @@ ip-cidr, 160.202.168.0/22, geo_cn
 ip-cidr, 160.202.212.0/22, geo_cn
 ip-cidr, 160.202.216.0/21, geo_cn
 ip-cidr, 160.202.224.0/19, geo_cn
+ip-cidr, 160.236.78.0/23, geo_cn
 ip-cidr, 160.250.14.0/23, geo_cn
 ip-cidr, 160.250.16.0/22, geo_cn
 ip-cidr, 160.250.24.0/23, geo_cn
@@ -7432,6 +7430,7 @@ ip-cidr, 162.4.136.0/23, geo_cn
 ip-cidr, 162.4.168.0/23, geo_cn
 ip-cidr, 162.4.198.0/23, geo_cn
 ip-cidr, 162.4.202.0/23, geo_cn
+ip-cidr, 162.4.230.0/23, geo_cn
 ip-cidr, 162.14.0.0/16, geo_cn
 ip-cidr, 162.105.0.0/16, geo_cn
 ip-cidr, 163.0.0.0/16, geo_cn
@@ -7465,7 +7464,6 @@ ip-cidr, 163.204.0.0/16, geo_cn
 ip-cidr, 163.223.28.0/23, geo_cn
 ip-cidr, 163.223.32.0/23, geo_cn
 ip-cidr, 163.223.124.0/23, geo_cn
-ip-cidr, 163.223.156.0/23, geo_cn
 ip-cidr, 163.223.173.0/24, geo_cn
 ip-cidr, 163.223.178.0/23, geo_cn
 ip-cidr, 163.223.216.0/23, geo_cn
@@ -9245,7 +9243,6 @@ ip6-cidr, 2001:df4:c580::/48, geo_cn
 ip6-cidr, 2001:df4:e140::/46, geo_cn
 ip6-cidr, 2001:df5:1440::/48, geo_cn
 ip6-cidr, 2001:df5:2fc0::/48, geo_cn
-ip6-cidr, 2001:df5:44c0::/48, geo_cn
 ip6-cidr, 2001:df5:4740::/48, geo_cn
 ip6-cidr, 2001:df5:4cc0::/48, geo_cn
 ip6-cidr, 2001:df5:5f80::/48, geo_cn
@@ -9934,6 +9931,7 @@ ip6-cidr, 2402:5f40::/32, geo_cn
 ip6-cidr, 2402:6060::/32, geo_cn
 ip6-cidr, 2402:6280::/32, geo_cn
 ip6-cidr, 2402:62c0::/32, geo_cn
+ip6-cidr, 2402:6320::/32, geo_cn
 ip6-cidr, 2402:64c0::/32, geo_cn
 ip6-cidr, 2402:66c0::/32, geo_cn
 ip6-cidr, 2402:6740::/32, geo_cn

@@ -153,12 +153,28 @@ const RULE_SET = [
   },
   {
     "type": "remote",
+    "src": "geosite_longbridge",
+    "name": "geo_longbridge",
+    "format": "source",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/sing/geo/geosite/longbridge.json",
+    "download_detour": "auto-out"
+  },
+  {
+    "type": "remote",
+    "src": "geosite_futu",
+    "name": "geo_futu",
+    "format": "source",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/sing/geo/geosite/futu.json",
+    "download_detour": "auto-out"
+  },
+  {
+    "type": "remote",
     "src": "geosite_openai",
     "name": "geo_openai",
     "format": "source",
     "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/sing/geo-lite/geosite/openai.json",
     "download_detour": "auto-out"
-  },
+  },  
 ];
 
 const RULE_TYPE_MAP = {

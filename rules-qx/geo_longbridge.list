@@ -1,0 +1,12 @@
+host-suffix, longbridge.cloud, geo_longbridge
+host-suffix, longbridge.cn, geo_longbridge
+host-suffix, longbridge.com, geo_longbridge
+host-suffix, longbridge.global, geo_longbridge
+host-suffix, longbridge.hk, geo_longbridge
+host-suffix, longbridge.sg, geo_longbridge
+host-suffix, longbridgeapp.com, geo_longbridge
+host-suffix, longbridgehk.com, geo_longbridge
+host-suffix, longportapp.com, geo_longbridge
+host-suffix, lbctrl.com, geo_longbridge
+host-suffix, lbkrs.com, geo_longbridge
+host-suffix, wbrks.com, geo_longbridge

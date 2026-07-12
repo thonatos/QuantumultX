@@ -1,3 +1,5 @@
+host, zftksc.cdn-settings.appsflyersdk.com, geo_binance
+host, zftksc.launches.appsflyersdk.com, geo_binance
 host-suffix, binance.cc, geo_binance
 host-suffix, binance.charity, geo_binance
 host-suffix, binance.cloud, geo_binance
@@ -27,12 +29,17 @@ host-suffix, binancezh.sh, geo_binance
 host-suffix, binancezh.top, geo_binance
 host-suffix, binanceapi.com, geo_binance
 host-suffix, binanceru.net, geo_binance
+host-suffix, bmwweb.solutions, geo_binance
+host-suffix, bnappweb.black, geo_binance
 host-suffix, bnbstatic.com, geo_binance
+host-suffix, bnbchain.org, geo_binance
 host-suffix, bntrace.com, geo_binance
+host-suffix, bsappapi.cc, geo_binance
 host-suffix, bsappapi.com, geo_binance
+host-suffix, bscdnweb.com, geo_binance
 host-suffix, nftstatic.com, geo_binance
-host-suffix, appsflayer.com, geo_binance
 host-suffix, saasexch.cc, geo_binance
 host-suffix, saasexch.co, geo_binance
 host-suffix, saasexch.com, geo_binance
+host-suffix, saasexch.info, geo_binance
 host-suffix, saasexch.io, geo_binance
