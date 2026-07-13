@@ -1,0 +1,30 @@
+# Apple Intelligence
+host, apps.mzstatic.com, OpenAI
+host, guzzoni.apple.com, OpenAI
+host, gateway.icloud.com.cn, OpenAI
+host, gspe1-ssl.ls.apple.com, OpenAI
+host, proxy.safebrowsing.apple, OpenAI
+
+host, mask-api.fe.apple-dns.net, OpenAI
+host, mask-api.icloud.com, OpenAI
+host, mask-t.apple-dns.net, OpenAI
+host, mask.apple-dns.net, OpenAI
+
+host-suffix, apple-relay.apple.com, OpenAI
+host-suffix, apple-relay.cloudflare.com, OpenAI
+host-suffix, apple-relay.fastly-edge.com, OpenAI
+host-suffix, apple-relay.mask.apple-dns.net, OpenAI
+
+host-suffix, smoot.apple.com, OpenAI
+host-suffix, sora.com, OpenAI
+host-suffix, chat.com, OpenAI
+
+host-suffix, ls.apple.com, OpenAI
+host-suffix, cp2.cloudflare.com, OpenAI
+host-suffix, cp4.cloudflare.com, OpenAI
+host-suffix, gateway.icloud.com, OpenAI
+host-suffix, gspe1-ssl.ls.apple.com, OpenAI
+host-suffix, mask.icloud.com, OpenAI
+host-suffix, mask-h2.icloud.com, OpenAI
+
+host-keyword, chatgpt-async-webps-prod, OpenAI
