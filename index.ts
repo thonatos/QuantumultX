@@ -169,6 +169,14 @@ const RULE_SET = [
   },
   {
     "type": "remote",
+    "src": "geosite_ibkr",
+    "name": "geo_ibkr",
+    "format": "source",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/sing/geo/geosite/ibkr.json",
+    "download_detour": "auto-out"
+  },
+  {
+    "type": "remote",
     "src": "geosite_openai",
     "name": "geo_openai",
     "format": "source",
