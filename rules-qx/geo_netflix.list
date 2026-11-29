@@ -1,3 +1,5 @@
+ip-cidr, 9.187.0.0/16, geo_netflix
+ip-cidr, 9.188.0.0/16, geo_netflix
 ip-cidr, 23.246.0.0/18, geo_netflix
 ip-cidr, 37.77.184.0/21, geo_netflix
 ip-cidr, 45.57.0.0/17, geo_netflix
@@ -12,6 +14,7 @@ ip-cidr, 198.38.96.0/19, geo_netflix
 ip-cidr, 198.45.48.0/20, geo_netflix
 ip-cidr, 207.45.72.0/22, geo_netflix
 ip-cidr, 208.75.76.0/22, geo_netflix
+ip-cidr, 211.32.144.208/28, geo_netflix
 ip6-cidr, 2607:fb10::/32, geo_netflix
 ip6-cidr, 2620:10c:7000::/44, geo_netflix
 ip6-cidr, 2a00:86c0::/32, geo_netflix
