@@ -215,8 +215,7 @@ const writeRule = (dir: string, name: string, data: string) => {
   const filePath = path.join(fileDir, name);
 
   if (!fs.existsSync(fileDir)) {
-    fs.writeFileSync(filePath, data);
-    return;
+    fs.mkdirSync(fileDir, { recursive: true });
   }
 
   fs.appendFileSync(filePath, data);
@@ -239,23 +238,38 @@ const parseRule = (name: string, type: string, rules: string | string[]) => {
   });
 };
 
+const requestWithRetry = async (url: string, retries = 3) => {
+  let lastError: unknown;
+
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    try {
+      return await request(url, {
+        followRedirect: true,
+        dispatcher: proxyAgent,
+        timeout: 30000,
+        dataType: 'json',
+      });
+    } catch (error) {
+      lastError = error;
+      console.log(`Request failed (attempt ${attempt}/${retries}) ${url}: ${error}`);
+      if (attempt < retries) {
+        await new Promise(resolve => setTimeout(resolve, 2000 * attempt));
+      }
+    }
+  }
+
+  throw lastError;
+};
+
 const transformRuleSet = async (src: string, name: string, url: string) => {
   // download singbox rules
-  const { data } = await request(url, {
-    followRedirect: true,
-    dispatcher: proxyAgent,
-    timeout: 30000,
-    dataType: 'json',
-  });
-
-  const singboxData = JSON.stringify(data, null, 2);
-  writeRule('rules-singbox', `${src}.json`, singboxData);
+  const { data } = await requestWithRetry(url);
 
   // transform rules
   const { version, rules } = data;
 
   if (version !== 2) {
-    return;
+    throw new Error(`Unsupported rule set version: ${version}`);
   }
 
   const newRules: string[] = [];
@@ -264,6 +278,16 @@ const transformRuleSet = async (src: string, name: string, url: string) => {
     Object.keys(item).forEach((key) => {
       if (!ruleTypes.has(key)) {
         ruleTypes.add(key);
+      }
+    });
+
+    // warn about rule types QX can't express (e.g. domain_regex)
+    Object.keys(item).forEach((key) => {
+      if (!RULE_TYPE_MAP[key as keyof typeof RULE_TYPE_MAP]) {
+        const skipped = Array.isArray(item[key]) ? item[key] : [item[key]];
+        skipped.forEach((rule: string) => {
+          console.warn(`Warning: skipped unsupported rule type "${key}" in ${src}: ${rule}`);
+        });
       }
     });
 
@@ -277,20 +301,19 @@ const transformRuleSet = async (src: string, name: string, url: string) => {
   });
 
   console.log(`Transformed ${src} rules:`, newRules.length);
-  // save qx rules
-  const qxData = newRules.join('\n');
-  writeRule('rules-qx', `${name}.list`, qxData + '\n');
+
+  return {
+    singbox: { file: `${src}.json`, data: JSON.stringify(data, null, 2) },
+    qx: { file: `${name}.list`, data: newRules.join('\n') + '\n' },
+  };
 };
 
 const main = async () => {
   const ruleSetList = RULE_SET.filter((item) => item.type === 'remote')
 
-  // clear rule dirs
-  clearRuleDir('rules-singbox');
-  clearRuleDir('rules-qx');
-
-  // download and transform rules
-  await Promise.all(
+  // download and transform rules (keep old files until everything succeeds)
+  const failures: string[] = [];
+  const results = await Promise.all(
     ruleSetList.map(
       async (ruleSet) => {
         const { url, src, name } = ruleSet;
@@ -302,8 +325,9 @@ const main = async () => {
 
         try {
           console.log('Downloading', src, url);
-          await transformRuleSet(src, name, url);
+          return await transformRuleSet(src, name, url);
         } catch (error) {
+          failures.push(src);
           console.log(`Error downloading ${src}: ${error}`);
         }
       }
@@ -311,6 +335,23 @@ const main = async () => {
   );
 
   console.log('rule types', ruleTypes.values());
+
+  if (failures.length > 0) {
+    console.error(`Failed to download ${failures.length} rule set(s): ${failures.join(', ')}. Old rules kept.`);
+    process.exit(1);
+  }
+
+  // all downloads succeeded, replace old rules
+  clearRuleDir('rules-singbox');
+  clearRuleDir('rules-qx');
+
+  results.forEach((result) => {
+    if (!result) {
+      return;
+    }
+    writeRule('rules-singbox', result.singbox.file, result.singbox.data);
+    writeRule('rules-qx', result.qx.file, result.qx.data);
+  });
 }
 
 main();
