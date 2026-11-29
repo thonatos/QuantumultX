@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { ProxyAgent, request } from 'urllib';
+import { Agent, ProxyAgent, request } from 'urllib';
 
 const HTTP_PROXY = process.env.HTTP_PROXY;
 
@@ -195,7 +195,10 @@ const RULE_TYPE_MAP = {
 
 const ruleTypes = new Set();
 
-const proxyAgent = HTTP_PROXY ? new ProxyAgent(HTTP_PROXY) : undefined;
+// Always pass an explicit dispatcher: urllib without one falls back to Node's
+// built-in undici global dispatcher, which rejects urllib's maxRedirections
+// option ("use the redirect interceptor"). A urllib Agent supports it.
+const dispatcher = HTTP_PROXY ? new ProxyAgent(HTTP_PROXY) : new Agent();
 
 const clearRuleDir = (dir: string) => {
   const fileDir = path.resolve(import.meta.dirname, dir);
@@ -245,7 +248,7 @@ const requestWithRetry = async (url: string, retries = 3) => {
     try {
       return await request(url, {
         followRedirect: true,
-        dispatcher: proxyAgent,
+        dispatcher,
         timeout: 30000,
         dataType: 'json',
       });
