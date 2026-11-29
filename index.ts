@@ -1,5 +1,5 @@
-import fs from 'fs';
-import path from 'path';
+import fs from 'node:fs';
+import path from 'node:path';
 import { ProxyAgent, request } from 'urllib';
 
 const HTTP_PROXY = process.env.HTTP_PROXY;
@@ -198,7 +198,7 @@ const ruleTypes = new Set();
 const proxyAgent = HTTP_PROXY ? new ProxyAgent(HTTP_PROXY) : undefined;
 
 const clearRuleDir = (dir: string) => {
-  const fileDir = path.resolve(__dirname, dir);
+  const fileDir = path.resolve(import.meta.dirname, dir);
 
   if (fs.existsSync(fileDir)) {
     const files = fs.readdirSync(fileDir);
@@ -211,7 +211,7 @@ const clearRuleDir = (dir: string) => {
 };
 
 const writeRule = (dir: string, name: string, data: string) => {
-  const fileDir = path.resolve(__dirname, dir);
+  const fileDir = path.resolve(import.meta.dirname, dir);
   const filePath = path.join(fileDir, name);
 
   if (!fs.existsSync(fileDir)) {
