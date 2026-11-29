@@ -1,0 +1,50 @@
+name: Update rules
+
+on:
+  schedule:
+    # daily at 02:00 UTC (10:00 Asia/Shanghai)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-rules
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Download and transform rules
+        run: pnpm start
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add rules-qx rules-singbox
+          if git diff --cached --quiet; then
+            echo 'No rule changes.'
+            exit 0
+          fi
+          git commit -m 'feat: update geo rules'
+          git push
