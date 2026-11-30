@@ -36,7 +36,8 @@ A collection of custom rules and configurations for QuantumultX, a powerful netw
 
 - Run locally: `pnpm install && pnpm start` (Node >= 22.18; set `HTTP_PROXY` if needed)
 - Automated: the [Update rules](.github/workflows/update-rules.yml) workflow runs daily
-  (02:00 UTC) and commits changes; it can also be triggered manually from the Actions tab.
+  (08:00 UTC, after the upstream build completes) and commits changes; it can also
+  be triggered manually from the Actions tab.
 
 ## Contributing
 
