@@ -6,8 +6,10 @@ name: Update rules
 
 on:
   schedule:
-    # daily at 02:00 UTC (10:00 Asia/Shanghai)
-    - cron: '0 2 * * *'
+    # daily at 08:00 UTC (16:00 Asia/Shanghai). Upstream meta-rules-dat is
+    # scheduled at 22:30 UTC but routinely starts 4.5-7.5h late (observed
+    # finishes 03:10-06:16 UTC), so run well after its worst-case completion.
+    - cron: '0 8 * * *'
   workflow_dispatch:
 
 permissions:
