@@ -2186,7 +2186,6 @@ ip-cidr, 103.158.0.0/23, geo_cn
 ip-cidr, 103.158.8.0/23, geo_cn
 ip-cidr, 103.158.16.0/23, geo_cn
 ip-cidr, 103.158.74.0/23, geo_cn
-ip-cidr, 103.158.190.0/23, geo_cn
 ip-cidr, 103.158.200.0/23, geo_cn
 ip-cidr, 103.158.224.0/23, geo_cn
 ip-cidr, 103.159.122.0/23, geo_cn
@@ -5565,7 +5564,6 @@ ip6-cidr, 2001:df5:1440::/48, geo_cn
 ip6-cidr, 2001:df5:2fc0::/48, geo_cn
 ip6-cidr, 2001:df5:4740::/48, geo_cn
 ip6-cidr, 2001:df5:4cc0::/48, geo_cn
-ip6-cidr, 2001:df5:5f80::/48, geo_cn
 ip6-cidr, 2001:df5:7800::/48, geo_cn
 ip6-cidr, 2001:df6:40::/48, geo_cn
 ip6-cidr, 2001:df6:100::/48, geo_cn
