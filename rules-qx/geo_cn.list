@@ -5574,6 +5574,7 @@ ip6-cidr, 2001:df7:1480::/48, geo_cn
 ip6-cidr, 2001:df7:6600::/48, geo_cn
 ip6-cidr, 2001:df7:d940::/48, geo_cn
 ip6-cidr, 2001:df7:e580::/48, geo_cn
+ip6-cidr, 2001:df7:fd40::/48, geo_cn
 ip6-cidr, 2001:e08::/32, geo_cn
 ip6-cidr, 2001:e18::/32, geo_cn
 ip6-cidr, 2001:e80::/32, geo_cn
@@ -6288,6 +6289,7 @@ ip6-cidr, 2402:8300::/32, geo_cn
 ip6-cidr, 2402:8380::/32, geo_cn
 ip6-cidr, 2402:8420::/32, geo_cn
 ip6-cidr, 2402:85c0::/32, geo_cn
+ip6-cidr, 2402:8660::/32, geo_cn
 ip6-cidr, 2402:8800::/32, geo_cn
 ip6-cidr, 2402:8840::/32, geo_cn
 ip6-cidr, 2402:8900::/32, geo_cn
