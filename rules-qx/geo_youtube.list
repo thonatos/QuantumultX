@@ -1,13 +1,13 @@
+host, yt3.googleusercontent.com, geo_youtube
+host-suffix, ads.youtube.com, geo_youtube
 host-suffix, ggpht.cn, geo_youtube
 host-suffix, ggpht.com, geo_youtube
 host-suffix, googlevideo.com, geo_youtube
-host-suffix, gvt1.com, geo_youtube
-host-suffix, gvt2.com, geo_youtube
-host-suffix, video.google.com, geo_youtube
 host-suffix, wide-youtube.l.google.com, geo_youtube
 host-suffix, withyoutube.com, geo_youtube
 host-suffix, youtu.be, geo_youtube
 host-suffix, youtube, geo_youtube
+host-suffix, youtube-3rd-party.com, geo_youtube
 host-suffix, youtube-nocookie.com, geo_youtube
 host-suffix, youtube-ui.l.google.com, geo_youtube
 host-suffix, youtube.ae, geo_youtube
@@ -177,4 +177,3 @@ host-suffix, youtubekids.com, geo_youtube
 host-suffix, youtubemobilesupport.com, geo_youtube
 host-suffix, yt.be, geo_youtube
 host-suffix, ytimg.com, geo_youtube
-host-keyword, youtube, geo_youtube

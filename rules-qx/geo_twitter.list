@@ -20,19 +20,17 @@ ip6-cidr, 2606:1f80:f000::/36, geo_twitter
 ip6-cidr, 2a04:9d40:f000::/36, geo_twitter
 host-suffix, ads-twitter.com, geo_twitter
 host-suffix, cms-twdigitalassets.com, geo_twitter
-host-suffix, grok.com, geo_twitter
 host-suffix, periscope.tv, geo_twitter
 host-suffix, pscp.tv, geo_twitter
 host-suffix, t.co, geo_twitter
 host-suffix, tellapart.com, geo_twitter
 host-suffix, tweetdeck.com, geo_twitter
-host-suffix, twimg.co, geo_twitter
 host-suffix, twimg.com, geo_twitter
-host-suffix, twimg.org, geo_twitter
 host-suffix, twitpic.com, geo_twitter
 host-suffix, twitter.biz, geo_twitter
 host-suffix, twitter.com, geo_twitter
 host-suffix, twitter.jp, geo_twitter
+host-suffix, twitter.map.fastly.net, geo_twitter
 host-suffix, twittercommunity.com, geo_twitter
 host-suffix, twitterflightschool.com, geo_twitter
 host-suffix, twitterinc.com, geo_twitter
@@ -44,4 +42,3 @@ host-suffix, twttr.net, geo_twitter
 host-suffix, twvid.com, geo_twitter
 host-suffix, vine.co, geo_twitter
 host-suffix, x.com, geo_twitter
-host-keyword, twitter, geo_twitter
