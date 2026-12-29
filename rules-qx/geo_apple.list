@@ -85,6 +85,7 @@ host, cstat.apple.com, geo_apple
 host, cstat.cdn-apple.com, geo_apple
 host, dd-cdn.origin-apple.com.akadns.net, geo_apple
 host, dejavu.apple.com, geo_apple
+host, device-config.pcms.apple.com, geo_apple
 host, devimages-cdn.apple.com, geo_apple
 host, devstreaming-cdn.apple.com, geo_apple
 host, discussionschinese.apple.com, geo_apple

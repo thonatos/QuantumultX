@@ -16,6 +16,7 @@ host-suffix, contest.com, geo_telegram
 host-suffix, fragment.com, geo_telegram
 host-suffix, graph.org, geo_telegram
 host-suffix, quiz.directory, geo_telegram
+host-suffix, stel.com, geo_telegram
 host-suffix, t.me, geo_telegram
 host-suffix, tdesktop.com, geo_telegram
 host-suffix, telega.one, geo_telegram

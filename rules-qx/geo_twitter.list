@@ -18,6 +18,7 @@ ip6-cidr, 2400:6680:f000::/36, geo_twitter
 ip6-cidr, 2606:1f80:5000::/36, geo_twitter
 ip6-cidr, 2606:1f80:f000::/36, geo_twitter
 ip6-cidr, 2a04:9d40:f000::/36, geo_twitter
+host, o30969.ingest.us.sentry.io, geo_twitter
 host-suffix, ads-twitter.com, geo_twitter
 host-suffix, cms-twdigitalassets.com, geo_twitter
 host-suffix, periscope.tv, geo_twitter
