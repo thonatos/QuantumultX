@@ -8235,6 +8235,11 @@ host-suffix, allawntech.com, geo_cn
 host-suffix, allday.work, geo_cn
 host-suffix, allhistory.com, geo_cn
 host-suffix, alloyteam.com, geo_cn
+host-suffix, allsaints.group, geo_cn
+host-suffix, allsaints.site, geo_cn
+host-suffix, allsaints.tv, geo_cn
+host-suffix, allsaintsm.com, geo_cn
+host-suffix, allsaintsmusic.com, geo_cn
 host-suffix, allwinnertech.com, geo_cn
 host-suffix, allyes.com, geo_cn
 host-suffix, alog.umeng.com, geo_cn
@@ -8336,6 +8341,9 @@ host-suffix, askdiandian.com, geo_cn
 host-suffix, asklib.com, geo_cn
 host-suffix, asklink.com, geo_cn
 host-suffix, asktug.com, geo_cn
+host-suffix, asofme.com, geo_cn
+host-suffix, asofone.com, geo_cn
+host-suffix, asofone.xyz, geo_cn
 host-suffix, aspect-upush.umeng.com, geo_cn
 host-suffix, assp.sohu.com, geo_cn
 host-suffix, astral-vector.com, geo_cn
@@ -8401,6 +8409,7 @@ host-suffix, baidufree.com, geo_cn
 host-suffix, baidupan.com, geo_cn
 host-suffix, baidupcs.com, geo_cn
 host-suffix, baidustatic.com, geo_cn
+host-suffix, baiduyijian.com, geo_cn
 host-suffix, baiduyuncdn.com, geo_cn
 host-suffix, baiduyuncdn.net, geo_cn
 host-suffix, baifae.com, geo_cn
@@ -8452,6 +8461,7 @@ host-suffix, bblmw.com, geo_cn
 host-suffix, bce-cdn.com, geo_cn
 host-suffix, bce-cdn.net, geo_cn
 host-suffix, bcebos.com, geo_cn
+host-suffix, bcehost.com, geo_cn
 host-suffix, bcelive.com, geo_cn
 host-suffix, bcfmglobal.com, geo_cn
 host-suffix, bcvbw.com, geo_cn
@@ -8825,6 +8835,7 @@ host-suffix, cczq.com, geo_cn
 host-suffix, cczq.net, geo_cn
 host-suffix, cd120.com, geo_cn
 host-suffix, cd120.info, geo_cn
+host-suffix, cddyjy.com, geo_cn
 host-suffix, cdkeynogap.com, geo_cn
 host-suffix, cdn20.com, geo_cn
 host-suffix, cdn30.org, geo_cn
@@ -8928,6 +8939,7 @@ host-suffix, cfund108.com, geo_cn
 host-suffix, cfzq.com, geo_cn
 host-suffix, cg3da.com, geo_cn
 host-suffix, cgames.com, geo_cn
+host-suffix, cgsan.com, geo_cn
 host-suffix, cgws.com, geo_cn
 host-suffix, cgyouxi.com, geo_cn
 host-suffix, ch.com, geo_cn
@@ -9203,6 +9215,7 @@ host-suffix, cmpay.com, geo_cn
 host-suffix, cmread.com, geo_cn
 host-suffix, cn, geo_cn
 host-suffix, cn-beijing.aliyuncs.com, geo_cn
+host-suffix, cn-beijing.maas.aliyuncs.com, geo_cn
 host-suffix, cn-chengdu.aliyuncs.com, geo_cn
 host-suffix, cn-guangzhou.aliyuncs.com, geo_cn
 host-suffix, cn-hangzhou.aliyuncs.com, geo_cn
@@ -9377,6 +9390,7 @@ host-suffix, cyctapp.com, geo_cn
 host-suffix, cydiabc.top, geo_cn
 host-suffix, cyol.com, geo_cn
 host-suffix, cyol.net, geo_cn
+host-suffix, cysuo.com, geo_cn
 host-suffix, cyts.com, geo_cn
 host-suffix, cztv.com, geo_cn
 host-suffix, cztvcdn.com, geo_cn
@@ -9411,6 +9425,7 @@ host-suffix, daogou.ai, geo_cn
 host-suffix, daojia.com, geo_cn
 host-suffix, daotudashi.com, geo_cn
 host-suffix, daovoice.io, geo_cn
+host-suffix, dashscope.aliyuncs.com, geo_cn
 host-suffix, data.mistat.india.xiaomi.com, geo_cn
 host-suffix, data.mistat.intl.xiaomi.com, geo_cn
 host-suffix, data.mistat.rus.xiaomi.com, geo_cn
@@ -9607,6 +9622,7 @@ host-suffix, douban.fm, geo_cn
 host-suffix, doubanio.com, geo_cn
 host-suffix, doubao-dev.com, geo_cn
 host-suffix, doubao.com, geo_cn
+host-suffix, doubao.link, geo_cn
 host-suffix, doubaoapps.com, geo_cn
 host-suffix, doubaocdn.com, geo_cn
 host-suffix, doubo03.com, geo_cn
@@ -11126,6 +11142,7 @@ host-suffix, kcbebank.com, geo_cn
 host-suffix, kcdnvip.com, geo_cn
 host-suffix, kcttpa.com, geo_cn
 host-suffix, kd100.com, geo_cn
+host-suffix, kdgalaxy.com, geo_cn
 host-suffix, kdslife.com, geo_cn
 host-suffix, ke.com, geo_cn
 host-suffix, keboyunxiao.com, geo_cn
@@ -12259,6 +12276,7 @@ host-suffix, qiantucdn.com, geo_cn
 host-suffix, qianuni.com, geo_cn
 host-suffix, qianwen.com, geo_cn
 host-suffix, qianwenai.com, geo_cn
+host-suffix, qianwenaiapi.com, geo_cn
 host-suffix, qianxin.com, geo_cn
 host-suffix, qianxincdn.com, geo_cn
 host-suffix, qianxuecloud.com, geo_cn
@@ -12946,6 +12964,7 @@ host-suffix, tencentcloud.com, geo_cn
 host-suffix, tencentcloudapi.com, geo_cn
 host-suffix, tencentcloudclub.com, geo_cn
 host-suffix, tencentcloudcr.com, geo_cn
+host-suffix, tencentcloudmaas.com, geo_cn
 host-suffix, tencentcloudmarket.com, geo_cn
 host-suffix, tencentcloudns.com, geo_cn
 host-suffix, tencentcloudsec.com, geo_cn
@@ -12961,6 +12980,7 @@ host-suffix, tencenteiam.com, geo_cn
 host-suffix, tencentelasticsearch.com, geo_cn
 host-suffix, tencentid.com, geo_cn
 host-suffix, tencentidentity.com, geo_cn
+host-suffix, tencentmaas.com, geo_cn
 host-suffix, tencentmiying.com, geo_cn
 host-suffix, tencentmusic.com, geo_cn
 host-suffix, tencentproxy.com, geo_cn
@@ -14007,6 +14027,7 @@ host-suffix, yinhang123.net, geo_cn
 host-suffix, yinxiang.com, geo_cn
 host-suffix, yinyuetai.com, geo_cn
 host-suffix, yinzhaowang.com, geo_cn
+host-suffix, yiqiaigc.com, geo_cn
 host-suffix, yiqianbao.com, geo_cn
 host-suffix, yiqifa.com, geo_cn
 host-suffix, yiqifa.org, geo_cn
@@ -14305,6 +14326,7 @@ host-suffix, zjjslawyer.com, geo_cn
 host-suffix, zjshulong.com, geo_cn
 host-suffix, zjstv.com, geo_cn
 host-suffix, zjxhedu.com, geo_cn
+host-suffix, zjxingyun.xin, geo_cn
 host-suffix, zjzs.net, geo_cn
 host-suffix, zjzsa.com, geo_cn
 host-suffix, zllinks.com, geo_cn
